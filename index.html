@@ -3,727 +3,739 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blackline Co. — Business Plan</title>
+<title>Blackline Co. — Business Plan 2026</title>
 <style>
-:root{--gold:#b8922a;--text:#1a1a1a;--muted:#555;--faint:#888;--bg:#ffffff;--sb:#f7f7f5;--card:#ffffff;--block:#f2f2f0;--border:#e0e0dc;--accent:#1a1a1a}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+:root{
+  --gold:#b8922a;--gold-light:#f5e9d0;--gold-border:#e8d090;
+  --text:#1a1a1a;--muted:#555552;--faint:#999994;
+  --bg:#f8f8f6;--sb:#ffffff;--card:#ffffff;--block:#f4f4f2;--border:#e0e0dc;
+  --green:#2d6e4e;--green-bg:#eef7f2;--green-border:#b8dccb;
+  --blue:#2d4e8e;--blue-bg:#eef2f9;--blue-border:#b8c8e8;
+  --red:#8e2d2d;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);display:flex;height:100vh;overflow:hidden}
-#sb{width:210px;min-width:210px;background:var(--sb);border-right:1px solid var(--border);display:flex;flex-direction:column;overflow-y:auto;flex-shrink:0}
-.sb-logo{padding:18px 16px 14px;border-bottom:1px solid var(--border)}
-.sb-logo-t{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
-.sb-logo-s{font-size:9px;color:var(--gold);letter-spacing:.08em;margin-top:3px;font-weight:600}
-.sb-sec{padding:10px 16px 4px;font-size:9px;color:var(--faint);text-transform:uppercase;letter-spacing:.1em;font-weight:600}
-.sb-btn{display:block;width:100%;text-align:left;background:transparent;border:none;border-left:2px solid transparent;padding:9px 16px;font-size:11px;color:var(--muted);cursor:pointer;font-family:inherit;transition:all .15s}
-.sb-btn:hover{color:var(--text)}
-.sb-btn.active{background:#fff;border-left-color:var(--gold);color:var(--text);font-weight:600}
-#main{flex:1;overflow-y:auto;padding:32px 36px}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);display:flex;height:100vh;overflow:hidden}
+#sb{width:220px;min-width:220px;background:var(--sb);border-right:1px solid var(--border);display:flex;flex-direction:column;overflow-y:auto;flex-shrink:0}
+.sb-logo{padding:20px 18px 16px;border-bottom:1px solid var(--border)}
+.sb-logo-t{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.15em;color:var(--text)}
+.sb-logo-s{font-size:9px;color:var(--gold);letter-spacing:.12em;margin-top:2px;text-transform:uppercase}
+.sb-sec{padding:14px 18px 4px;font-size:9px;color:var(--faint);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.sb-btn{display:block;width:100%;text-align:left;background:transparent;border:none;border-left:2px solid transparent;padding:9px 18px;font-size:11px;color:var(--muted);cursor:pointer;font-family:'Inter',sans-serif;transition:all .15s}
+.sb-btn:hover{color:var(--text);background:#f0f0ee}
+.sb-btn.active{background:#fdf8ee;border-left-color:var(--gold);color:var(--text);font-weight:600}
+#main{flex:1;overflow-y:auto;padding:32px 36px 60px}
 .view{display:none}.view.active{display:block}
-.sh{border-bottom:2px solid var(--border);padding-bottom:16px;margin-bottom:24px}
-.sh-lbl{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:5px}
-.sh-title{font-size:24px;font-weight:700;color:var(--text);margin-bottom:6px}
-.sh-sub{font-size:13px;color:var(--muted);line-height:1.6}
-.blk{background:var(--block);border:1px solid var(--border);border-radius:8px;padding:16px 20px;margin-bottom:14px}
-.blk.acc{border-left:3px solid var(--gold)}.blk.wrn{background:#fffbf0;border:1px solid #e8d080;border-left:3px solid var(--gold)}
-.blk.dark{background:#1a1a1a;color:#e8e4de;border-color:#333}
-.blk-t{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin-bottom:10px}
-.blk p{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:8px}
-.blk p:last-child{margin-bottom:0}
-.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);gap:10px;align-items:flex-start}
+.sh{border-bottom:2px solid var(--border);padding-bottom:16px;margin-bottom:28px}
+.sh-lbl{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:6px}
+.sh-title{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:.06em;color:var(--text);margin-bottom:6px}
+.sh-sub{font-size:13px;color:var(--muted);line-height:1.7}
+.metric-grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.metric{flex:1;min-width:120px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px 18px}
+.metric-val{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.04em;color:var(--gold);margin-bottom:4px}
+.metric-lbl{font-size:11px;color:var(--muted);line-height:1.5}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:20px 22px;margin-bottom:16px}
+.card-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--faint);margin-bottom:14px}
+.card.gold-left{border-left:3px solid var(--gold)}
+.card.green-left{border-left:3px solid var(--green);background:var(--green-bg);border-color:var(--green-border)}
+.card.blue-left{border-left:3px solid var(--blue);background:var(--blue-bg);border-color:var(--blue-border)}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);gap:12px;align-items:flex-start}
 .row:last-child{border-bottom:none}
-.rl{font-size:13px;color:var(--muted);flex:1;line-height:1.5}.rv{font-size:13px;color:var(--text);text-align:right;font-weight:500}.rv.gold{color:var(--gold);font-weight:600}
-.stat-grid{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.stat{flex:1;min-width:120px;background:var(--block);border:1px solid var(--border);border-radius:8px;padding:14px 16px}
-.stat-n{font-size:22px;font-weight:700;color:var(--text);margin-bottom:3px}
-.stat-l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.section-title{font-size:13px;font-weight:700;color:var(--text);margin:16px 0 8px;text-transform:uppercase;letter-spacing:.06em}
-.tag{display:inline-block;font-size:10px;font-weight:600;padding:2px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.06em;margin:2px}
-.tag-green{background:#e8f5e8;color:#2a6e2a;border:1px solid #b8d8b8}
-.tag-gold{background:#fdf5e0;color:#8a6010;border:1px solid #e8c870}
-.tag-blue{background:#e8f0f8;color:#2a4a8a;border:1px solid #b8c8e8}
-.tag-red{background:#faeaea;color:#8a2a2a;border:1px solid #e8b8b8}
-.pill{display:inline-block;font-size:10px;font-weight:600;padding:3px 12px;border-radius:20px;background:var(--gold);color:#fff;margin-right:6px}
-.timeline-item{display:flex;gap:16px;margin-bottom:20px}
-.tl-dot{width:32px;height:32px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:2px}
-.tl-dot.done{background:#2a6e2a}
-.tl-dot.pending{background:#ccc;color:#666}
-.tl-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:4px}
-.tl-desc{font-size:12px;color:var(--muted);line-height:1.6}
-.tl-tag{font-size:10px;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
-.fin-table{width:100%;border-collapse:collapse;margin-bottom:16px}
-.fin-table th{background:var(--block);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--faint);padding:10px 14px;text-align:left;border-bottom:2px solid var(--border)}
-.fin-table td{font-size:13px;padding:9px 14px;border-bottom:1px solid var(--border);color:var(--text)}
-.fin-table tr:last-child td{border-bottom:none}
-.fin-table .total td{font-weight:700;background:#f7f7f5;color:var(--text)}
-.fin-table .profit td{font-weight:700;color:#2a6e2a}
-.fin-table .loss td{font-weight:700;color:#8a2a2a}
-.highlight-box{background:var(--gold);color:#fff;border-radius:8px;padding:16px 20px;margin-bottom:14px}
-.highlight-box .hb-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px;opacity:.85}
-.highlight-box .hb-val{font-size:28px;font-weight:700;margin-bottom:4px}
-.highlight-box .hb-sub{font-size:12px;opacity:.85}
-.note{background:#fffbf0;border:1px solid #e8d080;border-radius:6px;padding:10px 14px;font-size:12px;color:#7a5a10;line-height:1.6;margin-bottom:12px}
-.warning{background:#faeaea;border:1px solid #e8b8b8;border-radius:6px;padding:10px 14px;font-size:12px;color:#7a2a2a;line-height:1.6;margin-bottom:12px}
-.step{display:flex;gap:14px;margin-bottom:14px}
-.step-dot{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
-.step-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:3px}
-.step-desc{font-size:12px;color:var(--muted);line-height:1.6}
-.product-card{background:var(--block);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:10px}
-.pc-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.pc-name{font-size:14px;font-weight:700;color:var(--text)}
-.pc-price{font-size:18px;font-weight:700;color:var(--gold)}
-.pc-row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:12px}
-.pc-row:last-child{border-bottom:none}
-.pc-l{color:var(--muted)}.pc-r{color:var(--text);font-weight:500}
-.travel-card{background:var(--block);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:8px;padding:12px 16px;margin-bottom:10px}
-.tc-show{font-size:13px;font-weight:700;color:var(--text);margin-bottom:2px}
-.tc-dates{font-size:11px;color:var(--gold);font-weight:600;margin-bottom:6px}
-.tc-content{font-size:12px;color:var(--muted);line-height:1.6}
+.rl{font-size:12px;color:var(--muted);flex:1;line-height:1.5}
+.rv{font-size:12px;color:var(--text);text-align:right;font-weight:500;flex-shrink:0}
+.rv.gold{color:var(--gold);font-weight:700}
+.rv.green{color:var(--green);font-weight:600}
+.tag{display:inline-block;font-size:9px;font-weight:700;padding:2px 8px;border-radius:2px;text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+.tag-done{background:var(--green-bg);color:var(--green);border:1px solid var(--green-border)}
+.tag-pending{background:#fdf8ee;color:var(--gold);border:1px solid var(--gold-border)}
+.tag-upcoming{background:var(--block);color:var(--faint);border:1px solid var(--border)}
+.step{display:flex;gap:14px;margin-bottom:16px}
+.step-dot{width:28px;height:28px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+.step-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px}
+.step-desc{font-size:12px;color:var(--muted);line-height:1.7}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:0}
+th{text-align:left;padding:8px 12px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);border-bottom:2px solid var(--border);background:var(--block)}
+td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--muted);line-height:1.5}
+td:first-child{color:var(--text);font-weight:500}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;font-size:9px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.04em}
+.pill-gold{background:var(--gold-light);color:var(--gold);border:1px solid var(--gold-border)}
+.pill-green{background:var(--green-bg);color:var(--green);border:1px solid var(--green-border)}
+.pill-blue{background:var(--blue-bg);color:var(--blue);border:1px solid var(--blue-border)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.highlight{background:var(--gold-light);border:1px solid var(--gold-border);border-radius:6px;padding:14px 16px;margin-bottom:14px}
+.highlight p{font-size:13px;color:#6e4a0a;line-height:1.7}
+.highlight-title{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:8px}
+.phase{background:var(--block);border:1px solid var(--border);border-radius:8px;padding:18px 20px;margin-bottom:14px}
+.phase-title{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:14px}
+.section-divider{border:none;border-top:1px solid var(--border);margin:20px 0}
+p{font-size:13px;color:var(--muted);line-height:1.75;margin-bottom:10px}
+h3{font-size:13px;font-weight:700;color:var(--text);margin-bottom:8px;margin-top:16px}
+ul{padding-left:18px;margin-bottom:10px}
+li{font-size:12px;color:var(--muted);line-height:1.8;margin-bottom:2px}
 </style>
 </head>
 <body>
 <div id="sb">
   <div class="sb-logo">
     <div class="sb-logo-t">BLACKLINE CO.</div>
-    <div class="sb-logo-s">BUSINESS PLAN · 2026</div>
+    <div class="sb-logo-s">Business Plan · 2026</div>
   </div>
   <div class="sb-sec">Overview</div>
-  <button class="sb-btn active" onclick="showView('summary',this)">Executive Summary</button>
-  <button class="sb-btn" onclick="showView('identity',this)">Brand Identity</button>
+  <button class="sb-btn active" onclick="show('exec',this)">Executive Summary</button>
+  <button class="sb-btn" onclick="show('brand',this)">Brand Identity</button>
   <div class="sb-sec">Planning</div>
-  <button class="sb-btn" onclick="showView('schedule',this)">Master Schedule</button>
-  <button class="sb-btn" onclick="showView('legal',this)">Legal & Business Setup</button>
-  <button class="sb-btn" onclick="showView('banking',this)">Banking & Taxes</button>
+  <button class="sb-btn" onclick="show('schedule',this)">Master Schedule</button>
+  <button class="sb-btn" onclick="show('legal',this)">Legal & Business</button>
+  <button class="sb-btn" onclick="show('banking',this)">Banking & Taxes</button>
   <div class="sb-sec">Growth</div>
-  <button class="sb-btn" onclick="showView('market',this)">Market Analysis</button>
-  <button class="sb-btn" onclick="showView('product',this)">Product Strategy</button>
-  <button class="sb-btn" onclick="showView('sourcing',this)">Sourcing & Sampling</button>
-  <button class="sb-btn" onclick="showView('content',this)">Content & Marketing</button>
-  <button class="sb-btn" onclick="showView('travel',this)">Travel Content Plan</button>
-  <button class="sb-btn" onclick="showView('store',this)">Store & Website</button>
-  <button class="sb-btn" onclick="showView('email',this)">Email Marketing</button>
+  <button class="sb-btn" onclick="show('market',this)">Market Analysis</button>
+  <button class="sb-btn" onclick="show('product',this)">Product Strategy</button>
+  <button class="sb-btn" onclick="show('sourcing',this)">Sourcing & Sampling</button>
+  <button class="sb-btn" onclick="show('content',this)">Content & Marketing</button>
+  <button class="sb-btn" onclick="show('travel',this)">Travel Content</button>
+  <button class="sb-btn" onclick="show('store',this)">Store & Website</button>
   <div class="sb-sec">Financials</div>
-  <button class="sb-btn" onclick="showView('financial',this)">Financial Plan</button>
-  <button class="sb-btn" onclick="showView('margins',this)">Margins & Overhead</button>
-  <button class="sb-btn" onclick="showView('goals',this)">Goals & Milestones</button>
+  <button class="sb-btn" onclick="show('financial',this)">Financial Plan</button>
+  <button class="sb-btn" onclick="show('margins',this)">Margins & Overhead</button>
+  <button class="sb-btn" onclick="show('goals',this)">Goals & Milestones</button>
 </div>
 
 <div id="main">
 
 <!-- EXECUTIVE SUMMARY -->
-<div class="view active" id="v-summary">
+<div class="view active" id="v-exec">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Executive Summary</div><div class="sh-sub">Above the Line — or You're Not.</div></div>
-  <div class="blk dark">
-    <div class="blk-t" style="color:#888">The Brand</div>
-    <p style="color:#e8e4de;font-size:15px;line-height:1.8">Blackline Co. is a premium training apparel brand built around one idea: the standard you don't fall below. For men and women who train seriously, live intentionally, and want clothing that represents who they actually are — not who a brand tells them to be.</p>
-    <p style="color:#b8922a;font-size:13px;margin-top:10px;font-style:italic">Not Gymshark. Not Lululemon. The premium gap between them — better quality than fast fashion fitness, more accessible than $100 shorts.</p>
+  <div class="metric-grid">
+    <div class="metric"><div class="metric-val">$200K+</div><div class="metric-lbl">Year 2 Income Target</div></div>
+    <div class="metric"><div class="metric-val">90</div><div class="metric-lbl">Days to Drop 01</div></div>
+    <div class="metric"><div class="metric-val">$3,500</div><div class="metric-lbl">Product Budget</div></div>
+    <div class="metric"><div class="metric-val">2 YR</div><div class="metric-lbl">Timeline to Full Time</div></div>
   </div>
-  <div class="stat-grid">
-    <div class="stat"><div class="stat-n">$100K</div><div class="stat-l">Year 1 Target</div></div>
-    <div class="stat"><div class="stat-n">$300K+</div><div class="stat-l">Year 2 Projection</div></div>
-    <div class="stat"><div class="stat-n">90</div><div class="stat-l">Days to Drop 01</div></div>
-    <div class="stat"><div class="stat-n">$3,500</div><div class="stat-l">Product Budget</div></div>
-  </div>
-  <div class="blk acc">
-    <div class="blk-t">What's Locked In</div>
-    <div class="row"><span class="rl">Brand Name</span><span class="rv">Blackline Co.</span></div>
-    <div class="row"><span class="rl">Legal Name</span><span class="rv">Blackline Performance Co. LLC</span></div>
-    <div class="row"><span class="rl">Primary Tagline</span><span class="rv">Above the Line — or You're Not.</span></div>
-    <div class="row"><span class="rl">EIN</span><span class="rv">41-5355588</span></div>
-    <div class="row"><span class="rl">Domain</span><span class="rv">theblacklineco.com</span></div>
-    <div class="row"><span class="rl">Instagram / TikTok</span><span class="rv">@blacklineco.official</span></div>
-    <div class="row"><span class="rl">Email</span><span class="rv">blacklineco.brand@gmail.com</span></div>
-    <div class="row"><span class="rl">Drop 01 Target</span><span class="rv gold">~Day 90</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Business Model</div>
-    <p>Content → Audience → Premium Product → Scale. Build the brand identity and following first through daily content on TikTok and Instagram. Launch Drop 01 into an audience that already believes in the brand. Reinvest revenue into inventory, product expansion, and paid ads.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Founder Story</div>
-    <p>Built by a regular guy from Spokane. VP of Sales at an e-commerce accelerator. Travels for work. Trains no matter where he is. Never had anything handed to him. Blackline Co. is the brand he wanted to exist — so he built it. That story comes through in every piece of content without ever having to say it out loud.</p>
+  <div class="card gold-left">
+    <div class="card-title">The Brand</div>
+    <p>Blackline Co. is a premium training apparel brand built around one idea: the standard you don't fall below. For men and women who train seriously, live intentionally, and want clothing that represents who they actually are — not who a brand tells them to be.</p>
+    <p>Not Gymshark. Not Lululemon. The premium gap between them — better quality than fast fashion fitness, more accessible than $100 shorts.</p>
   </div>
   <div class="two-col">
-    <div class="blk" style="margin-bottom:0"><div class="blk-t">Men's Line</div><p>Performance and discipline. Edge without aggression. Built for the gym and the real world.</p></div>
-    <div class="blk" style="margin-bottom:0"><div class="blk-t">Women's Line</div><p>Clean, fashion-forward, functional. Training apparel that looks as good outside the gym as in it.</p></div>
+    <div class="card"><div class="card-title">Men's Line</div><p>Performance and discipline. Edge without aggression. Built for the gym and the real world.</p></div>
+    <div class="card"><div class="card-title">Women's Line</div><p>Clean, fashion-forward, functional. Training apparel that looks as good outside the gym as in it.</p></div>
+  </div>
+  <div class="card">
+    <div class="card-title">What's Locked In</div>
+    <div class="row"><span class="rl">Brand Name</span><span class="rv">Blackline Co.</span></div>
+    <div class="row"><span class="rl">Legal Name</span><span class="rv">Blackline Performance Co. LLC</span></div>
+    <div class="row"><span class="rl">EIN</span><span class="rv">41-5355588</span></div>
+    <div class="row"><span class="rl">Domain</span><span class="rv">theblacklineco.com</span></div>
+    <div class="row"><span class="rl">Socials</span><span class="rv">@blacklineco.official</span></div>
+    <div class="row"><span class="rl">Trademark Filed</span><span class="rv gold">Serial #99774755 — Class 25 ✓</span></div>
+    <div class="row"><span class="rl">Logo</span><span class="rv green">Wordmark + Above the Line graphic — Approved ✓</span></div>
+    <div class="row"><span class="rl">Icon Logo</span><span class="rv">In progress — Fiverr order placed</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Business Model</div>
+    <p>Content → Audience → Premium Product → Scale. Build the brand identity and following first through daily content on TikTok and Instagram. Launch Drop 01 into an audience that already believes in the brand. Reinvest revenue into inventory, product expansion, and paid ads.</p>
+  </div>
+  <div class="card">
+    <div class="card-title">Founder Story</div>
+    <p>Built by a regular guy from Spokane. VP of Sales at an e-commerce accelerator. Travels for work. Trains no matter where he is. Never had anything handed to him. Blackline Co. is the brand he wanted to exist — so he built it. That story comes through in every piece of content without ever having to say it out loud.</p>
+  </div>
+  <div class="card">
+    <div class="card-title">2-Year Vision</div>
+    <p>Year 1 — Build the brand, prove the product, establish the audience. Target $100K revenue. Reinvest everything.</p>
+    <p>Year 2 — Scale the brand to the point where it replaces the day job. Target $600K+ revenue, $200K+ personal income. Full time on Blackline Co. by end of year 2.</p>
   </div>
 </div>
 
 <!-- BRAND IDENTITY -->
-<div class="view" id="v-identity">
+<div class="view" id="v-brand">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Brand Identity</div><div class="sh-sub">Who we are, what we stand for, and how we show up.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Core Idea</div>
+  <div class="card gold-left">
+    <div class="card-title">Core Idea</div>
     <p>The standard you don't fall below. Not motivation. Not hype. A standard — and you either hold it or you don't. This isn't about being elite. It's about being the person who shows up every day and holds the line, no matter what.</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Tagline System</div>
+  <div class="card">
+    <div class="card-title">Tagline System</div>
     <div class="row"><span class="rl">Primary</span><span class="rv gold">Above the Line — or You're Not.</span></div>
     <div class="row"><span class="rl">Supporting</span><span class="rv">Stay Above the Line</span></div>
     <div class="row"><span class="rl">Supporting</span><span class="rv">Hold Your Standard</span></div>
     <div class="row"><span class="rl">Supporting</span><span class="rv">The Standard You Don't Fall Below</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Brand Positioning</div>
+  <div class="card">
+    <div class="card-title">Brand Positioning</div>
     <div class="row"><span class="rl">Above</span><span class="rv">Gymshark — mass market, trend-chasing, everyone</span></div>
     <div class="row"><span class="rl">Below</span><span class="rv">Lululemon / Ten Thousand — $100+ pricing</span></div>
-    <div class="row"><span class="rl">Blackline Co.</span><span class="rv gold">Premium quality. Accessible price. Real identity.</span></div>
+    <div class="row"><span class="rl gold" style="font-weight:600">Blackline Co.</span><span class="rv gold">Premium quality. Accessible price. Real identity.</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Aesthetic</div>
-    <div class="row"><span class="rl">Colors</span><span class="rv">Black, Off-White, Sand, Olive, Charcoal</span></div>
+  <div class="card">
+    <div class="card-title">Visual Identity</div>
+    <div class="row"><span class="rl">Brand Colors</span><span class="rv">Black, Gold, White</span></div>
+    <div class="row"><span class="rl">Apparel Colors</span><span class="rv">Black, Off-White, Sand, Olive, Charcoal</span></div>
+    <div class="row"><span class="rl">Logo — Primary</span><span class="rv">BLACKLINE co. wordmark with underline</span></div>
+    <div class="row"><span class="rl">Logo — Secondary</span><span class="rv">Above the Line / Or You're Not graphic</span></div>
+    <div class="row"><span class="rl">Logo — Icon</span><span class="rv">Abstract geometric mark — in development</span></div>
     <div class="row"><span class="rl">Feel</span><span class="rv">Minimal, modern, disciplined, premium</span></div>
     <div class="row"><span class="rl">NOT</span><span class="rv">Military cringe, loud logos, gym bro energy, cheap blanks</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Five Pillars</div>
+  <div class="card">
+    <div class="card-title">Five Pillars</div>
     <div class="row"><span class="rl">01</span><span class="rv">Performance</span></div>
     <div class="row"><span class="rl">02</span><span class="rv">Discipline</span></div>
     <div class="row"><span class="rl">03</span><span class="rv">Composure</span></div>
     <div class="row"><span class="rl">04</span><span class="rv">Intention</span></div>
     <div class="row"><span class="rl">05</span><span class="rv">Edge</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Target Audience</div>
+  <div class="card">
+    <div class="card-title">Target Audience</div>
     <p>Men and women, 18–45. $50K–$200K income. From the bodybuilder who trains twice a day to the mom who gets to the gym twice a week — what they share is a standard they hold themselves to. It's not about fitness level. It's about accountability. Blackline Co. is for anyone who refuses to fall below their own line — whatever that line looks like for them.</p>
   </div>
-  <div class="blk wrn">
-    <div class="blk-t">What Makes Someone Buy</div>
-    <p>They see the content. They feel like it was made for them. They think — "that's me, that's my standard." When the drop comes, buying the tee isn't an impulse purchase. It's them saying yes to who they already are. That's the goal of every single piece of content.</p>
+  <div class="card">
+    <div class="card-title">Content Visual Philosophy</div>
+    <p>Not every post should be dark and moody. The tone should match the content type. Heavy training = dark and cinematic. Lifestyle, women's content, morning routines = brighter, cleaner, more aspirational. The brand identity is consistent through the font, text style, and messaging — not just the color grade.</p>
+    <div class="row"><span class="rl">Dark & Moody</span><span class="rv">Heavy training, mindset, brand statements, outdoor morning</span></div>
+    <div class="row"><span class="rl">Bright & Clean</span><span class="rv">Lifestyle, female creators, product shots, morning routine</span></div>
+    <div class="row"><span class="rl">Always</span><span class="rv">Bold white text, consistent font, on-brand captions</span></div>
   </div>
 </div>
 
 <!-- MASTER SCHEDULE -->
 <div class="view" id="v-schedule">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Master Schedule</div><div class="sh-sub">Everything in order. Follow this chronologically.</div></div>
-
-  <div class="section-title">Days 1–7 — Foundation</div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Brand Identity</div><div class="tl-title">Create Gmail + Social Accounts</div><div class="tl-desc">blacklineco.brand@gmail.com · @blacklineco.official on Instagram and TikTok.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Legal</div><div class="tl-title">File LLC</div><div class="tl-desc">Blackline Performance Co. LLC filed via sos.wa.gov. $180. Pending OSOS review.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Legal</div><div class="tl-title">Obtain EIN</div><div class="tl-desc">EIN: 41-5355588. Filed via IRS.gov. Free.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Store</div><div class="tl-title">Register Domain</div><div class="tl-desc">theblacklineco.com registered via Namecheap. $6.99/year.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Banking</div><div class="tl-title">Mercury Business Account</div><div class="tl-desc">Applied and in review. USAA connected via Plaid. 2FA and mobile app set up.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Accounting</div><div class="tl-title">Wave Accounting Set Up</div><div class="tl-desc">waveapps.com — free. Will connect to Mercury after account approval.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot done">✓</div><div><div class="tl-tag">Content</div><div class="tl-title">First Videos Posted</div><div class="tl-desc">Day 1: 580 views. Day 2 and Day 3 posted. Daily posting habit established.</div></div></div>
-
-  <div class="section-title">Week 2</div>
-  <div class="timeline-item"><div class="tl-dot">2</div><div><div class="tl-tag">Design</div><div class="tl-title">Logo — Order on Fiverr</div><div class="tl-desc">Wordmark logo ordered. Budget ~$20–50. Brief submitted: bold, minimal, black text on grey background. Possible icon logo to follow. Files: AI, SVG, PNG, PDF.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Legal</div><div class="tl-title">Upload LLC Certificate to Mercury</div><div class="tl-desc">Once Washington State approves LLC (2–5 business days), upload official Certificate of Formation to Mercury to complete account setup.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Store</div><div class="tl-title">Research Shopify Theme</div><div class="tl-desc">Free: Dawn or Sense. Paid: Prestige or Impulse (~$350). Dark, minimal, premium feel.</div></div></div>
-
-  <div class="section-title">Week 3</div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Sourcing</div><div class="tl-title">Begin Manufacturer Research</div><div class="tl-desc">Research domestic and overseas blank suppliers. Target: premium fabrics, consistent quality, training-appropriate construction. No Gildan. See Sourcing & Sampling section.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Store</div><div class="tl-title">Set Up Shopify Store</div><div class="tl-desc">$39/month Basic. Connect theblacklineco.com. Install Judge.me reviews app.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Email</div><div class="tl-title">Set Up Klaviyo</div><div class="tl-desc">Free to 250 contacts. Welcome flow, abandoned cart, post-purchase. Add email pop-up to Shopify.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Content</div><div class="tl-title">Introduce Female Content Creators</div><div class="tl-desc">Begin featuring fit women in content. Training clips, lifestyle shots. Brand is for everyone who holds the standard.</div></div></div>
-
-  <div class="section-title">Month 2 — Product Development</div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Sourcing</div><div class="tl-title">Order Samples from 2–3 Manufacturers</div><div class="tl-desc">Budget: $300–400. Order tees and hoodies in your actual size. Train in them. Wash them 3x. Evaluate fabric, fit, shrinkage, and construction. Do not launch without this step.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Legal</div><div class="tl-title">Apply for Washington Business License</div><div class="tl-desc">dor.wa.gov. ~$19/year. Required before making any sales.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Legal</div><div class="tl-title">File Trademark</div><div class="tl-desc">USPTO.gov. ~$250–$350. Class 25 (clothing). File after logo is finalized. Takes 8–12 months but filing date is what matters.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Banking</div><div class="tl-title">First Quarterly Tax Payment</div><div class="tl-desc">Due April 15. Set aside 28% of all revenue. Pay via IRS Direct Pay.</div></div></div>
-
-  <div class="section-title">Month 3 — Drop 01</div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Product</div><div class="tl-title">Place First Production Order</div><div class="tl-desc">Budget: ~$2,500. 50–75 units across tees and hoodies, men and women, key sizes. Use manufacturer selected from sampling process.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Content</div><div class="tl-title">Launch Drop 01</div><div class="tl-desc">Full product reveal Reel at 6–8 PM. TikTok first, then Instagram. Stories with link sticker. Female creators in launch content. Cousin (100K IG followers) posts story mention.</div></div></div>
-  <div class="timeline-item"><div class="tl-dot pending">–</div><div><div class="tl-tag">Marketing</div><div class="tl-title">Launch Paid Ads</div><div class="tl-desc">$150 Instagram ads. Target: men and women 18–40, fitness, discipline, lifestyle. Only boost content that already performed organically.</div></div></div>
+  <div class="card">
+    <div class="card-title">Days 1–14 — Foundation</div>
+    <div class="row"><span class="rl"><span class="tag tag-done">Done</span> Brand Identity</span><span class="rv">Gmail, socials, domain, LLC, EIN all locked in</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-done">Done</span> Banking</span><span class="rv">Mercury approved, Wave Pro connected, Amex Blue Business applied</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-done">Done</span> Logo</span><span class="rv">Wordmark + Above the Line graphic approved. Icon in progress.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-done">Done</span> Trademark</span><span class="rv">BLACKLINE CO. filed — Class 25 — Serial #99774755</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-done">Done</span> Content</span><span class="rv">14 days of content posted. Daily posting habit established.</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Week 3–4 — Build & Activate</div>
+    <div class="row"><span class="rl"><span class="tag tag-pending">Now</span> Female Creators</span><span class="rv">Activate 2–3 women now. Film content, have them share to their stories.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-pending">Now</span> Icon Logo</span><span class="rv">Receive from Nadesign5. Approve and get final files.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-pending">Now</span> Shopify Setup</span><span class="rv">Once icon logo is approved. Adelle theme. theblacklineco.com connected.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-pending">Soon</span> WA Business License</span><span class="rv">dor.wa.gov — ~$19/year. Required before any sales.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-pending">Soon</span> Sampling Begins</span><span class="rv">Order blanks from 2–3 suppliers. Test protocol. See Sourcing section.</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Month 2 — Product Development</div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Sample Testing</span><span class="rv">Train in samples. Wash 3x. Female creators test women's pieces. Competitor comparison.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Print Testing</span><span class="rv">Test screen print and embroidery on approved blank. Pick print method.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Product Photography</span><span class="rv">Plan shoot with female creators and yourself in the product.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Product Photography Shoot</span><span class="rv">Book photographer/videographer. Half day at Rewired 247. Men's and women's shoot. Must happen before Drop 01 launch. Budget $300–600.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Cousin Briefing</span><span class="rv">Brief Australian cousin (100K IG) on Drop 01. Prepare story mention.</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Month 3 — Drop 01</div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Production Order</span><span class="rv">~$2,500. 50–75 units. Men's tees + shorts. Women's sports bra + biker shorts + tee.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Drop 01 Launch</span><span class="rv">Full product reveal reel at 6–8 PM. Female creators in launch content. Cousin story mention.</span></div>
+    <div class="row"><span class="rl"><span class="tag tag-upcoming">Upcoming</span> Paid Ads Start</span><span class="rv">$150 Instagram ads on best performing organic content. Target: 18–45, fitness, lifestyle.</span></div>
+  </div>
 </div>
 
 <!-- LEGAL -->
 <div class="view" id="v-legal">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Legal & Business Setup</div><div class="sh-sub">Everything you need to operate legally and be protected.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Completed ✓</div>
-    <div class="row"><span class="rl">LLC Filed</span><span class="rv">Blackline Performance Co. LLC — pending OSOS review</span></div>
-    <div class="row"><span class="rl">EIN</span><span class="rv gold">41-5355588</span></div>
-    <div class="row"><span class="rl">Domain</span><span class="rv">theblacklineco.com</span></div>
+  <div class="card green-left">
+    <div class="card-title">Completed ✓</div>
+    <div class="row"><span class="rl">LLC Filed</span><span class="rv green">Blackline Performance Co. LLC — Active ✓</span></div>
+    <div class="row"><span class="rl">EIN</span><span class="rv green">41-5355588 ✓</span></div>
+    <div class="row"><span class="rl">Domain</span><span class="rv green">theblacklineco.com ✓</span></div>
+    <div class="row"><span class="rl">Trademark Filed</span><span class="rv green">Serial #99774755 — Class 25 — Filed 04/20/2026 ✓</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Still To Do</div>
-    <div class="row"><span class="rl">Upload LLC Certificate to Mercury</span><span class="rv">Once WA state approves</span></div>
-    <div class="row"><span class="rl">Washington State Business License</span><span class="rv">dor.wa.gov — ~$19/year</span></div>
-    <div class="row"><span class="rl">Trademark Blackline Co.</span><span class="rv">USPTO.gov — ~$250–350</span></div>
+  <div class="card gold-left">
+    <div class="card-title">Still To Do</div>
+    <div class="row"><span class="rl">Washington State Business License</span><span class="rv">dor.wa.gov — ~$19/year — before Drop 01</span></div>
+    <div class="row"><span class="rl">Trademark — Proof of Use</span><span class="rv">Submit when product launches. USPTO will notify you.</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Why Each Matters</div>
+  <div class="card">
+    <div class="card-title">Why Each Matters</div>
     <p><strong>LLC</strong> — Protects your personal assets. If someone sues the brand, your personal savings are protected.</p>
     <p><strong>EIN</strong> — Your business tax ID. Needed for bank account, Shopify payouts, and quarterly taxes.</p>
     <p><strong>Business License</strong> — Washington State requires this before you make any sales. Get it before Drop 01.</p>
-    <p><strong>Trademark</strong> — Protects your brand name and logo. Takes 8–12 months but filing date is what matters. File after logo is finalized.</p>
+    <p><strong>Trademark</strong> — BLACKLINE CO. is now protected in Class 25 (apparel) from your filing date of 04/20/2026. Takes 8–12 months to fully register but your rights begin at filing. You can use ™ immediately. Use ® only after full registration.</p>
   </div>
-  <div class="note">The LLC certificate from Washington State will arrive via email once OSOS review is complete (2–5 business days from 4/6/2026). Once received, upload it to Mercury to complete your account setup.</div>
 </div>
 
 <!-- BANKING -->
 <div class="view" id="v-banking">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Banking & Taxes</div><div class="sh-sub">Keep your money clean and stay out of trouble with the IRS.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Business Banking — Mercury</div>
-    <div class="row"><span class="rl">Status</span><span class="rv tag tag-green">Certificate Uploaded ✓ — Awaiting Final Approval</span></div>
-    <div class="row"><span class="rl">Account</span><span class="rv">Free business checking — no minimums, no fees</span></div>
-    <div class="row"><span class="rl">Connected</span><span class="rv">USAA via Plaid</span></div>
-    <div class="row"><span class="rl">Next Step</span><span class="rv">Connect Mercury to Wave after approval</span></div>
+  <div class="card">
+    <div class="card-title">Business Banking — Mercury</div>
+    <div class="row"><span class="rl">Status</span><span class="rv green">Approved & Active ✓</span></div>
+    <div class="row"><span class="rl">Checking Account</span><span class="rv">••8917 — where sales revenue will deposit</span></div>
+    <div class="row"><span class="rl">IO Credit Card</span><span class="rv">Cash-secured — requires checking balance to use</span></div>
+    <div class="row"><span class="rl">Note</span><span class="rv">Fund checking account to activate IO card spending</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">The 28% Rule</div>
+  <div class="card">
+    <div class="card-title">Business Credit Card — Amex Blue Business Cash</div>
+    <div class="row"><span class="rl">Status</span><span class="rv gold">Applied — Pending Decision</span></div>
+    <div class="row"><span class="rl">Cash Back</span><span class="rv">2% on all purchases up to $50K/year</span></div>
+    <div class="row"><span class="rl">Annual Fee</span><span class="rv">None</span></div>
+    <div class="row"><span class="rl">Use For</span><span class="rv">All Blackline Co. business expenses going forward</span></div>
+  </div>
+  <div class="card gold-left">
+    <div class="card-title">The 28% Rule</div>
     <p>Every time money hits your Mercury account, immediately move 28% to a separate savings account. This covers federal income tax, self-employment tax, and Washington sales tax. Do this from the very first sale. Never touch it.</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Quarterly Tax Dates</div>
+  <div class="card">
+    <div class="card-title">Quarterly Tax Dates</div>
     <div class="row"><span class="rl">Q1 Payment</span><span class="rv">April 15</span></div>
     <div class="row"><span class="rl">Q2 Payment</span><span class="rv">June 15</span></div>
     <div class="row"><span class="rl">Q3 Payment</span><span class="rv">September 15</span></div>
     <div class="row"><span class="rl">Q4 Payment</span><span class="rv">January 15</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Bookkeeping — Wave</div>
-    <p>Use Wave (waveapps.com) from day one. Log every expense. Keep receipts in a Google Drive folder labeled "Blackline Receipts." Connect Mercury to Wave after account approval for automatic transaction tracking.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">What to Track From Day One</div>
-    <div class="row"><span class="rl">Every purchase</span><span class="rv">Log in Wave immediately</span></div>
-    <div class="row"><span class="rl">Every sale</span><span class="rv">Move 28% to savings same day</span></div>
-    <div class="row"><span class="rl">Every receipt</span><span class="rv">Photo → Google Drive</span></div>
-    <div class="row"><span class="rl">Month 6+</span><span class="rv">CPA review — ~$150–300</span></div>
+  <div class="card">
+    <div class="card-title">Wave Accounting</div>
+    <p>Wave Pro ($198/year) connected to Mercury. Every expense logged. Every receipt photographed and saved. Use Wave to generate P&L reports monthly so you always know if the brand is making money.</p>
+    <div class="row"><span class="rl">Startup Expenses Logged</span><span class="rv green">$480.62 recorded ✓</span></div>
+    <div class="row"><span class="rl">Fiverr — Icon Logo</span><span class="rv">$155 — log when card clears</span></div>
+    <div class="row"><span class="rl">Trademark Filing</span><span class="rv">$350 — log now</span></div>
   </div>
 </div>
 
 <!-- MARKET ANALYSIS -->
 <div class="view" id="v-market">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Market Analysis</div><div class="sh-sub">The gap, the opportunity, and why now.</div></div>
-  <div class="stat-grid">
-    <div class="stat"><div class="stat-n">$96B</div><div class="stat-l">US Performance Apparel</div></div>
-    <div class="stat"><div class="stat-n">$394B</div><div class="stat-l">Global Athleisure</div></div>
-    <div class="stat"><div class="stat-n">0.1%</div><div class="stat-l">= $96M opportunity</div></div>
+  <div class="metric-grid">
+    <div class="metric"><div class="metric-val">$96B</div><div class="metric-lbl">US Performance Apparel</div></div>
+    <div class="metric"><div class="metric-val">$394B</div><div class="metric-lbl">Global Athleisure</div></div>
+    <div class="metric"><div class="metric-val">0.1%</div><div class="metric-lbl">= $96M opportunity</div></div>
   </div>
-  <div class="blk acc">
-    <div class="blk-t">The Gap</div>
+  <div class="card gold-left">
+    <div class="card-title">The Gap</div>
     <p>Gymshark owns "everyone." Lululemon owns "premium athleisure." NOBULL owns "hard training." Nobody owns what Blackline Co. is — a disciplined performance lifestyle brand for men AND women, with a real identity, premium quality, and a price point real people can actually pull the trigger on without thinking twice.</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Competitive Positioning</div>
+  <div class="card">
+    <div class="card-title">Competitive Positioning</div>
     <div class="row"><span class="rl">Gymshark</span><span class="rv">Mass market. Trend driven. Everyone. $30–60.</span></div>
     <div class="row"><span class="rl">Lululemon</span><span class="rv">Premium athleisure. $100–150. High barrier.</span></div>
     <div class="row"><span class="rl">Ten Thousand</span><span class="rv">Performance focused. $80–120. Men only.</span></div>
     <div class="row"><span class="rl">NOBULL</span><span class="rv">CrossFit/hard training. Niche. $60–100.</span></div>
-    <div class="row"><span class="rl gold">Blackline Co.</span><span class="rv gold">Premium feel. $35–75. Men + Women. Real identity.</span></div>
+    <div class="row"><span class="rl">DFYNE</span><span class="rv">UK-based. 1.2M followers. Generic "define your journey" messaging. $40–80.</span></div>
+    <div class="row"><span class="rl gold" style="font-weight:600">Blackline Co.</span><span class="rv gold">Premium feel. $35–75. Men + Women. Real identity. Real founder.</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Why Blackline Co. Wins</div>
+  <div class="card">
+    <div class="card-title">Why Blackline Co. Wins</div>
     <p><strong>Authenticity</strong> — The founder actually trains. Actually travels. Actually lives this. That story is worth more than any marketing budget.</p>
-    <p><strong>Both genders</strong> — Most discipline-focused brands skew male. Blackline Co. owns both from launch.</p>
+    <p><strong>Both genders from day one</strong> — Most discipline-focused brands skew male. Blackline Co. owns both from launch.</p>
     <p><strong>Price sweet spot</strong> — Premium enough to feel like something. Accessible enough that buying isn't a debate.</p>
-    <p><strong>Community</strong> — Big brands have audiences. Blackline Co. is building a community. Communities buy and recruit.</p>
+    <p><strong>Real philosophy</strong> — "Above the Line or You're Not" means something. "DFYNE Your Journey" means nothing. Identity builds loyalty.</p>
     <p><strong>Content-first</strong> — The audience is built before the product exists. That's the unfair advantage.</p>
+    <p><strong>2026 timing</strong> — TikTok and Reels push content to strangers regardless of follower count. New brands can blow up overnight in a way that wasn't possible 5 years ago.</p>
   </div>
 </div>
 
 <!-- PRODUCT STRATEGY -->
 <div class="view" id="v-product">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Product Strategy</div><div class="sh-sub">What to drop, when, and how to price it. Built to look and feel premium.</div></div>
-  <div class="note">Product philosophy: No generic blanks. No cheap tees that shrink. Every piece must train well, feel premium, look great, and hold up over time. If you wouldn't wear it for 2 years, don't sell it.</div>
-
-  <div class="section-title">Drop 01 — Month 3</div>
-  <div class="product-card">
-    <div class="pc-header"><span class="pc-name">Core Tee — Men's + Women's</span><span class="pc-price">$42–48</span></div>
-    <div class="pc-row"><span class="pc-l">Target Blank</span><span class="pc-r">Premium 100% cotton or cotton/poly blend — to be confirmed via sampling</span></div>
-    <div class="pc-row"><span class="pc-l">Colors</span><span class="pc-r">Black, Off-White, Sand (launch), Olive, Charcoal (future)</span></div>
-    <div class="pc-row"><span class="pc-l">Men's Fit</span><span class="pc-r">Relaxed athletic — not boxy, not skin tight</span></div>
-    <div class="pc-row"><span class="pc-l">Women's Fit</span><span class="pc-r">Slightly fitted — flattering, gym appropriate</span></div>
-    <div class="pc-row"><span class="pc-l">Est. Unit Cost</span><span class="pc-r">$12–18 (bulk, confirmed after sampling)</span></div>
-    <div class="pc-row"><span class="pc-l">Target Margin</span><span class="pc-r">55–65%</span></div>
+  <div class="highlight">
+    <div class="highlight-title">Product Philosophy</div>
+    <p>No generic blanks. No cheap tees that shrink. Every piece must train well, feel premium, look great, and hold up over time. If you wouldn't wear it for 2 years, don't sell it. The product has to match the brand.</p>
   </div>
-  <div class="product-card">
-    <div class="pc-header"><span class="pc-name">Hoodie — Men's + Women's</span><span class="pc-price">$68–78</span></div>
-    <div class="pc-row"><span class="pc-l">Target Blank</span><span class="pc-r">Premium fleece — heavyweight, minimal shrink, soft hand feel</span></div>
-    <div class="pc-row"><span class="pc-l">Colors</span><span class="pc-r">Black, Charcoal (launch)</span></div>
-    <div class="pc-row"><span class="pc-l">Men's Fit</span><span class="pc-r">Relaxed, training-appropriate</span></div>
-    <div class="pc-row"><span class="pc-l">Women's Fit</span><span class="pc-r">Slightly cropped or fitted option</span></div>
-    <div class="pc-row"><span class="pc-l">Est. Unit Cost</span><span class="pc-r">$22–30 (bulk, confirmed after sampling)</span></div>
-    <div class="pc-row"><span class="pc-l">Target Margin</span><span class="pc-r">55–60%</span></div>
+  <div class="card">
+    <div class="card-title">Drop 01 — Summer Launch (Month 3)</div>
+    <div class="row"><span class="rl">Men's Performance Tee</span><span class="rv gold">$42–48</span></div>
+    <div class="row"><span class="rl">Men's Training Shorts (6" inseam)</span><span class="rv gold">$48–58</span></div>
+    <div class="row"><span class="rl">Women's Sports Bra</span><span class="rv gold">$38–45</span></div>
+    <div class="row"><span class="rl">Women's Biker Shorts</span><span class="rv gold">$42–52</span></div>
+    <div class="row"><span class="rl">Women's Performance Tee</span><span class="rv gold">$38–45</span></div>
+    <div class="row"><span class="rl">Launch Colors</span><span class="rv">Black first. Off-white/sand if budget allows.</span></div>
+    <div class="row"><span class="rl">Sizing — Men's</span><span class="rv">S, M, L, XL</span></div>
+    <div class="row"><span class="rl">Sizing — Women's</span><span class="rv">XS, S, M, L, XL — inclusive from launch</span></div>
+    <div class="row"><span class="rl">Why no hoodies</span><span class="rv">Summer launch. Hoodies move to Drop 02 (fall).</span></div>
   </div>
-
-  <div class="section-title">Drop 02 — Month 5</div>
-  <div class="product-card">
-    <div class="pc-header"><span class="pc-name">Signature Hat</span><span class="pc-price">$34–38</span></div>
-    <div class="pc-row"><span class="pc-l">Blank</span><span class="pc-r">Richardson 112 or equivalent premium structured cap</span></div>
-    <div class="pc-row"><span class="pc-l">Decoration</span><span class="pc-r">Embroidered logo</span></div>
-    <div class="pc-row"><span class="pc-l">Colors</span><span class="pc-r">Black, Charcoal</span></div>
+  <div class="card">
+    <div class="card-title">Drop 02 — Fall (Month 5–6)</div>
+    <div class="row"><span class="rl">Men's + Women's Hoodies</span><span class="rv">$68–78 — heavyweight, minimal shrink</span></div>
+    <div class="row"><span class="rl">Women's Leggings</span><span class="rv">$55–68 — compression, training appropriate</span></div>
+    <div class="row"><span class="rl">Signature Hat</span><span class="rv">$34–38 — Richardson 112 or equiv. Embroidered logo.</span></div>
   </div>
-
-  <div class="section-title">Future Drops — Month 6+</div>
-  <div class="blk">
-    <div class="blk-t">Product Roadmap</div>
-    <div class="row"><span class="rl">Drop 03</span><span class="rv">Men's training shorts + Women's tight shorts</span></div>
-    <div class="row"><span class="rl">Drop 04</span><span class="rv">Men's tanks + Women's sports bras</span></div>
-    <div class="row"><span class="rl">Drop 05</span><span class="rv">Joggers / sweats — men's and women's</span></div>
-    <div class="row"><span class="rl">Future</span><span class="rv">Leggings, long sleeves, full training kits</span></div>
+  <div class="card">
+    <div class="card-title">Future Drops — Month 6+</div>
+    <div class="row"><span class="rl">Drop 03</span><span class="rv">Men's tanks + Women's tanks</span></div>
+    <div class="row"><span class="rl">Drop 04</span><span class="rv">Joggers / sweats — men's and women's</span></div>
+    <div class="row"><span class="rl">Drop 05</span><span class="rv">Leggings, long sleeves, full training kits</span></div>
+    <div class="row"><span class="rl">Custom Manufacturing</span><span class="rv">Year 2 — move from blanks to fully custom product</span></div>
   </div>
-  <div class="note">Never launch everything at once. Each drop creates urgency and gives you content to build toward. Limited runs on early drops. Scale inventory as demand proves itself.</div>
+  <div class="card">
+    <div class="card-title">Blank to Custom Manufacturing Roadmap</div>
+    <p><strong>Phase 1 — Blanks (Drop 01, Summer 2026):</strong> Launch with premium blanks. Prove demand. Learn what sells. Gather real customer feedback on fit and quality.</p>
+    <p><strong>Phase 2 — Hybrid (Drop 03–04):</strong> Start developing first custom piece alongside continuing to sell blanks. Shorts go custom first — fit and waistband are most important to get right.</p>
+    <p><strong>Phase 3 — Full Custom (Year 2):</strong> Revenue funds custom production minimums. Launch fully custom product as a brand evolution. Position it as the brand leveling up — customers celebrate it.</p>
+    <p><strong>How to communicate the transition:</strong> "Drop 01 was built on the best blanks we could find. Drop 04 is built from scratch. Our fabric. Our fit. Our standard." That's not a betrayal — that's growth.</p>
+  </div>
 </div>
 
 <!-- SOURCING & SAMPLING -->
 <div class="view" id="v-sourcing">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Sourcing & Sampling</div><div class="sh-sub">How to find the right manufacturer, test the product, and produce the right way.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">The Standard</div>
+  <div class="highlight">
+    <div class="highlight-title">The Standard</div>
     <p>Blackline Co. is a premium brand. The product must match. No generic blanks that shrink after three washes. No fabric that pills or loses shape. Every piece needs to train well, feel premium, look great worn out of the gym, and hold up for years. You cannot put your name on something you wouldn't wear yourself.</p>
   </div>
 
-  <div class="section-title">Phase 1 — Sampling ($300–400 budget)</div>
-  <div class="blk">
-    <div class="blk-t">Step 1 — Identify 2–3 Blank Suppliers</div>
-    <p>Start with these proven premium blank suppliers used by legitimate apparel brands:</p>
+  <div class="phase">
+    <div class="phase-title">Phase 1 — Blank Sampling ($300–400 budget)</div>
+    <div class="card-title" style="margin-bottom:12px">Step 1 — Identify 2–3 Blank Suppliers</div>
     <div class="row"><span class="rl">Bella+Canvas</span><span class="rv">bellacorporatewear.com — premium retail blanks</span></div>
     <div class="row"><span class="rl">Next Level Apparel</span><span class="rv">nextlevelapparel.com — soft hand feel, great fit</span></div>
-    <div class="row"><span class="rl">American Apparel</span><span class="rv">Premium cotton, USA made options available</span></div>
     <div class="row"><span class="rl">AS Colour</span><span class="rv">ascolour.com — premium NZ brand, excellent quality</span></div>
-    <div class="row"><span class="rl">Allmade</span><span class="rv">Sustainable premium blanks — great feel</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Step 2 — Order Samples Direct</div>
-    <p>Order 1–2 tees and 1 hoodie from each supplier you want to test. Order in your actual training size. Budget $20–40 per supplier. Total: ~$100–150 for blanks alone.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Step 3 — The Test Protocol</div>
-    <div class="step"><div class="step-dot">1</div><div><div class="step-title">Wear it to train</div><div class="step-desc">Train in it for a full session. Does it move right? Does it breathe? Does it stay in place?</div></div></div>
-    <div class="step"><div class="step-dot">2</div><div><div class="step-title">Wash it 3 times</div><div class="step-desc">Warm water, normal cycle. Check for shrinkage, color fade, and shape loss after each wash.</div></div></div>
-    <div class="step"><div class="step-dot">3</div><div><div class="step-title">Evaluate the hand feel</div><div class="step-desc">Does it feel premium? Does it feel like a $45 tee? Would you pay $45 for it?</div></div></div>
-    <div class="step"><div class="step-dot">4</div><div><div class="step-title">Check the construction</div><div class="step-desc">Seams, stitching, collar. Does it hold up? Does the collar stay crisp?</div></div></div>
-    <div class="step"><div class="step-dot">5</div><div><div class="step-title">Select your blank</div><div class="step-desc">Pick the one that passes all four tests. That's your production blank for Drop 01.</div></div></div>
+    <div class="row"><span class="rl">American Apparel</span><span class="rv">Premium cotton, USA made options available</span></div>
+    <div class="row"><span class="rl">For Women's Pieces</span><span class="rv">Also sample: Gymshark blanks supplier research, Vapor Apparel, ATC (sports bras)</span></div>
   </div>
 
-  <div class="section-title">Phase 2 — Print/Decoration Sampling ($100–150)</div>
-  <div class="blk">
-    <div class="blk-t">Decoration Options</div>
-    <div class="row"><span class="rl">Screen Print</span><span class="rv">Best for tees. Clean, durable, premium look.</span></div>
-    <div class="row"><span class="rl">Embroidery</span><span class="rv">Best for hats and chest logos. Premium feel.</span></div>
-    <div class="row"><span class="rl">DTG (Direct to Garment)</span><span class="rv">Avoid for now — less durable, not premium enough.</span></div>
+  <div class="phase">
+    <div class="phase-title">Phase 2 — Order & Test</div>
+    <div class="step"><div class="step-dot">1</div><div><div class="step-title">Order samples direct</div><div class="step-desc">Order 1–2 tees, 1 pair of shorts, 1 sports bra, 1 biker shorts from each supplier. Order in your actual size. Budget $20–40 per supplier. ~$150–200 total for blanks.</div></div></div>
+    <div class="step"><div class="step-dot">2</div><div><div class="step-title">Wear it to train</div><div class="step-desc">Train in it for a full session. Does it move right? Does it breathe? Does it stay in place? Does it look good mid-workout? You need honest answers, not hopeful ones.</div></div></div>
+    <div class="step"><div class="step-dot">3</div><div><div class="step-title">Wash it 3 times</div><div class="step-desc">Warm water, normal cycle. Check for shrinkage, color fade, and shape loss after each wash. A premium tee should look the same after 50 washes as it did on day one.</div></div></div>
+    <div class="step"><div class="step-dot">4</div><div><div class="step-title">Evaluate the hand feel</div><div class="step-desc">Does it feel premium? Does it feel like a $45 tee? Would you pay $45 for it? If the answer is anything less than yes — move to the next supplier.</div></div></div>
+    <div class="step"><div class="step-dot">5</div><div><div class="step-title">Check the construction</div><div class="step-desc">Seams, stitching, collar. Does it hold up? Does the collar stay crisp? Are the seams straight and reinforced? Pull on it hard — does anything come apart?</div></div></div>
+    <div class="step"><div class="step-dot">6</div><div><div class="step-title">Fit testing across body types</div><div class="step-desc">Get samples into the hands of your male friends AND your female creators. Document specific feedback — not just "feels good" but sizing notes, fit through shoulders, waist, hips, length. Women's sizing especially — get detailed feedback from multiple body types.</div></div></div>
+    <div class="step"><div class="step-dot">7</div><div><div class="step-title">Competitor comparison</div><div class="step-desc">Buy a Gymshark tee ($35) and a Ten Thousand tee ($58). Hold them next to your sample. How does yours compare? This tells you exactly where you sit in the market and whether your pricing is justified.</div></div></div>
+    <div class="step"><div class="step-dot">8</div><div><div class="step-title">Select your blank</div><div class="step-desc">Pick the one that passes all tests. That's your production blank for Drop 01.</div></div></div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-title">Phase 3 — Print & Decoration Sampling ($100–150)</div>
+    <div class="card-title" style="margin-bottom:10px">Decoration Options</div>
+    <div class="row"><span class="rl">Screen Print</span><span class="rv">Best for tees. Clean, durable, premium look. Use this.</span></div>
+    <div class="row"><span class="rl">Embroidery</span><span class="rv">Best for hats and chest logos. Premium feel. Use for hats.</span></div>
+    <div class="row"><span class="rl">DTG (Direct to Garment)</span><span class="rv">Avoid — less durable, not premium enough.</span></div>
     <div class="row"><span class="rl">Heat Transfer</span><span class="rv">Avoid — peels over time, looks cheap.</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Finding a Screen Printer</div>
-    <p>Search "screen printing [your city]" or use printful.com for first run if needed. For bulk, find a local or regional screen printer — better quality control, faster turnaround, ability to check proofs in person. Get quotes from 2–3 printers. Ask for a print sample on your actual blank before committing.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Print Placement Specs</div>
-    <div class="row"><span class="rl">Left chest</span><span class="rv">3.5" wide</span></div>
-    <div class="row"><span class="rl">Center chest</span><span class="rv">10–11" wide</span></div>
-    <div class="row"><span class="rl">Back print</span><span class="rv">11–12" wide, 2–3" from collar</span></div>
+    <hr class="section-divider">
+    <div class="card-title" style="margin-bottom:10px">Print Testing Protocol</div>
+    <p>Test screen print on your approved blank before committing to a production run. Check print quality at 1 foot and 10 feet. Wash it 3 times — does the print hold? Does it crack or fade? Only proceed to production when the print looks as good after washing as it did fresh.</p>
+    <div class="row"><span class="rl">Left chest placement</span><span class="rv">3.5" wide</span></div>
+    <div class="row"><span class="rl">Center chest placement</span><span class="rv">10–11" wide</span></div>
+    <div class="row"><span class="rl">Back print placement</span><span class="rv">11–12" wide, 2–3" from collar</span></div>
   </div>
 
-  <div class="section-title">Phase 3 — Production Order (~$2,500)</div>
-  <div class="blk">
-    <div class="blk-t">First Run Plan</div>
-    <div class="row"><span class="rl">Total units</span><span class="rv">50–75 pieces</span></div>
-    <div class="row"><span class="rl">Men's tees</span><span class="rv">~20 units (S/M/L/XL)</span></div>
-    <div class="row"><span class="rl">Women's tees</span><span class="rv">~15 units (XS/S/M/L)</span></div>
-    <div class="row"><span class="rl">Men's hoodies</span><span class="rv">~12 units (S/M/L/XL)</span></div>
-    <div class="row"><span class="rl">Women's hoodies</span><span class="rv">~10 units (XS/S/M/L)</span></div>
-    <div class="row"><span class="rl">Colors</span><span class="rv">Black first. Off-white/sand if budget allows.</span></div>
+  <div class="phase">
+    <div class="phase-title">Phase 5 — Product Photography & Video Shoot</div>
+    <div class="card-title" style="margin-bottom:10px">When to Schedule</div>
+    <p>Once samples are approved and printed — approximately Month 2. Give yourself 2–3 weeks before Drop 01 launch so you have time to edit and build the Shopify store with real product images.</p>
+    <hr class="section-divider">
+    <div class="card-title" style="margin-bottom:10px">Photographer/Videographer</div>
+    <p>Find a local Spokane photographer comfortable with fitness/lifestyle content. Budget $300–600 for a half day shoot. Search Instagram for local photographers whose work feels dark, minimal, and premium. Avoid photographers who only shoot weddings or portraits — you need someone who understands brand aesthetic.</p>
+    <div class="row"><span class="rl">Budget</span><span class="rv">$300–600 for half day</span></div>
+    <div class="row"><span class="rl">Where to find</span><span class="rv">Instagram search "Spokane photographer" — look for fitness/lifestyle portfolios</span></div>
+    <div class="row"><span class="rl">Alternative</span><span class="rv">Your daughter films content already — she can shoot product lifestyle with your direction</span></div>
+    <hr class="section-divider">
+    <div class="card-title" style="margin-bottom:10px">Men's Shoot Details</div>
+    <div class="row"><span class="rl">Who</span><span class="rv">You — in the product at the gym (Rewired 247)</span></div>
+    <div class="row"><span class="rl">Products to shoot</span><span class="rv">Performance tee, training shorts — front, back, side, in motion</span></div>
+    <div class="row"><span class="rl">Shot types</span><span class="rv">Training in product (weighted movements), standing lifestyle, close-up of logo on chest, shorts in motion during squat/lunge</span></div>
+    <div class="row"><span class="rl">Environment</span><span class="rv">Gym floor, weight rack background, turf area — dark and premium</span></div>
+    <div class="row"><span class="rl">Lighting</span><span class="rv">Dark gym lighting — moody, intentional. Not bright studio.</span></div>
+    <div class="row"><span class="rl">Vibe</span><span class="rv">Serious, disciplined, real training — not posed fitness influencer</span></div>
+    <hr class="section-divider">
+    <div class="card-title" style="margin-bottom:10px">Women's Shoot Details</div>
+    <div class="row"><span class="rl">Who</span><span class="rv">2–3 of your female creators — different body types if possible</span></div>
+    <div class="row"><span class="rl">Products to shoot</span><span class="rv">Sports bra, biker shorts, women's tee — individually and as sets</span></div>
+    <div class="row"><span class="rl">Shot types</span><span class="rv">Training in product (cable work, dumbbell movements), standing lifestyle, close-up of logo, sports bra and biker shorts set together, tee standalone</span></div>
+    <div class="row"><span class="rl">Environment</span><span class="rv">Mix — gym setting AND brighter lifestyle setting (natural light, outdoor, clean background)</span></div>
+    <div class="row"><span class="rl">Lighting — gym shots</span><span class="rv">Dark and moody — matches brand</span></div>
+    <div class="row"><span class="rl">Lighting — lifestyle shots</span><span class="rv">Bright and clean — appeals to female audience</span></div>
+    <div class="row"><span class="rl">Vibe</span><span class="rv">Strong, confident, real — not overly posed or hyper-sexualized</span></div>
+    <hr class="section-divider">
+    <div class="card-title" style="margin-bottom:10px">Shot List — Must Have</div>
+    <div class="row"><span class="rl">Hero shot</span><span class="rv">You + female creator both in product, gym environment</span></div>
+    <div class="row"><span class="rl">Product flat lay</span><span class="rv">Each piece laid flat on dark surface — overhead shot for Shopify</span></div>
+    <div class="row"><span class="rl">Logo close-up</span><span class="rv">Chest logo tight — shows quality of print</span></div>
+    <div class="row"><span class="rl">In motion</span><span class="rv">Each product being worn during actual movement — not standing still</span></div>
+    <div class="row"><span class="rl">Detail shots</span><span class="rv">Fabric texture, waistband, seams — shows premium quality</span></div>
+    <div class="row"><span class="rl">Content for reels</span><span class="rv">Have photographer/videographer shoot short video clips too — launch content</span></div>
   </div>
-  <div class="warning">Do not over-order for Drop 01. It's better to sell out and reorder than to be stuck with 200 units. Selling out creates urgency and demand for Drop 02.</div>
+    <div class="row"><span class="rl">Total units</span><span class="rv">50–75 pieces</span></div>
+    <div class="row"><span class="rl">Men's tees</span><span class="rv">~15 units (S/M/L/XL)</span></div>
+    <div class="row"><span class="rl">Men's shorts (6" inseam)</span><span class="rv">~12 units (S/M/L/XL)</span></div>
+    <div class="row"><span class="rl">Women's sports bra</span><span class="rv">~10 units (XS/S/M/L/XL)</span></div>
+    <div class="row"><span class="rl">Women's biker shorts</span><span class="rv">~10 units (XS/S/M/L/XL)</span></div>
+    <div class="row"><span class="rl">Women's tee</span><span class="rv">~10 units (XS/S/M/L/XL)</span></div>
+    <div class="row"><span class="rl">Colors</span><span class="rv">Black first. Off-white if budget allows.</span></div>
+    <div class="row"><span class="rl">Photography plan</span><span class="rv">Schedule product shoot with female creators and yourself before launch</span></div>
+    <p style="margin-top:12px">Do not over-order for Drop 01. Sell out and reorder for Drop 02. Urgency is a sales tool.</p>
+  </div>
 </div>
 
 <!-- CONTENT & MARKETING -->
 <div class="view" id="v-content">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Content & Marketing</div><div class="sh-sub">How you build the audience and create customers before you have a product to sell.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">The Strategy</div>
+  <div class="card gold-left">
+    <div class="card-title">The Strategy</div>
     <p>Content is your only free growth channel. TikTok and Instagram Reels push to strangers regardless of follower count. Post every day. Build the brand identity first — make people feel something. Drop the product into an audience that already believes in what you stand for. Every post has two jobs: grow the following and build the desire to buy.</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Content Pillars</div>
+  <div class="card">
+    <div class="card-title">Content Pillars</div>
     <div class="row"><span class="rl">Standards</span><span class="rv">The line. Holding it. What it looks like daily.</span></div>
-    <div class="row"><span class="rl">Training</span><span class="rv">Real gym content. Tight shots. You in it.</span></div>
+    <div class="row"><span class="rl">Training</span><span class="rv">Real gym content. Full body and tight shots. You in it.</span></div>
     <div class="row"><span class="rl">Lifestyle</span><span class="rv">Travel, mornings, hotel gyms, the real day.</span></div>
     <div class="row"><span class="rl">Reality Check</span><span class="rv">Direct, honest. Makes people look inward.</span></div>
     <div class="row"><span class="rl">Brand</span><span class="rv">Product teases, reveals, brand story moments.</span></div>
+    <div class="row"><span class="rl">Female Creators</span><span class="rv">Training content, lifestyle, product wear. Tag @blacklineco.official.</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Platform Priority</div>
+  <div class="card">
+    <div class="card-title">Visual Tone — Mix It Up</div>
+    <div class="row"><span class="rl">Dark & Moody</span><span class="rv">Heavy training, mindset posts, outdoor morning runs</span></div>
+    <div class="row"><span class="rl">Bright & Clean</span><span class="rv">Female creator content, lifestyle, product shots, morning routine</span></div>
+    <div class="row"><span class="rl">Always</span><span class="rv">Bold white text overlay, consistent font, on-brand captions</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Content Creators — Activate Now</div>
+    <div class="row"><span class="rl">Founder</span><span class="rv">In select content — training, travel, brand story moments</span></div>
+    <div class="row"><span class="rl">Female Creators (2–3 now, grow to 4–5)</span><span class="rv">Ages 20–32, fit, training focused. Activate immediately — not week 3.</span></div>
+    <div class="row"><span class="rl">Australian Cousin</span><span class="rv">100K IG followers, fitness audience. Story mention at Drop 01.</span></div>
+    <div class="row"><span class="rl">What to ask creators</span><span class="rv">Film training content → you edit with Blackline aesthetic → they share to their stories</span></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Platform Priority</div>
     <div class="row"><span class="rl">1. TikTok</span><span class="rv">Growth engine — always post here first</span></div>
     <div class="row"><span class="rl">2. Instagram Reels</span><span class="rv">Within 30 min of TikTok</span></div>
-    <div class="row"><span class="rl">3. Instagram Stories</span><span class="rv">Daily engagement with existing followers</span></div>
+    <div class="row"><span class="rl">3. Instagram Stories</span><span class="rv">Daily engagement — reshare reels + original content</span></div>
     <div class="row"><span class="rl">4. Instagram Feed</span><span class="rv">Profile aesthetic — static posts and carousels</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Post Times</div>
-    <div class="row"><span class="rl">Weekdays</span><span class="rv">6:00–8:00 PM</span></div>
-    <div class="row"><span class="rl">Weekends</span><span class="rv">9:00–11:00 AM</span></div>
+    <div class="row"><span class="rl">Post Times — Weekdays</span><span class="rv">6:00–8:00 PM</span></div>
+    <div class="row"><span class="rl">Post Times — Weekends</span><span class="rv">9:00–11:00 AM</span></div>
     <div class="row"><span class="rl">Never</span><span class="rv">12:00–3:00 PM any day</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Content Creators</div>
-    <div class="row"><span class="rl">Founder</span><span class="rv">In select content — training, travel, real moments</span></div>
-    <div class="row"><span class="rl">Female creators (3–4)</span><span class="rv">Ages 20–32, fit, training focused. Week 3+</span></div>
-    <div class="row"><span class="rl">Cousin — Australia</span><span class="rv">100K IG followers, fitness audience. Week 3–4.</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Daily Comment Strategy</div>
-    <p>After every post, spend 20–30 minutes leaving genuine, sharp comments on accounts in your niche from @blacklineco.official. Never generic. Examples: "Discipline is the separator." / "Most people won't stay consistent long enough to find out." This drives profile clicks and signals the algorithm.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Paid Ads — Month 3+</div>
-    <p>Instagram only (stronger platform). $10/day for 15 days = $150. Target: men and women 18–40, interests in fitness, discipline, lifestyle, self-improvement. Only boost content that already performed organically. Never run ads on content that hasn't proven itself first.</p>
+  <div class="card">
+    <div class="card-title">Paid Ads — Month 3+</div>
+    <p>Instagram only. $10/day for 15 days = $150. Target: men and women 18–45, interests in fitness, discipline, lifestyle, self-improvement. Only boost content that already performed organically. Never run ads on content that hasn't proven itself first.</p>
   </div>
 </div>
 
-<!-- TRAVEL CONTENT -->
+<!-- TRAVEL -->
 <div class="view" id="v-travel">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Travel Content Plan</div><div class="sh-sub">The standard travels with you. Every city, every hotel gym, every early morning.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Why Travel Content Works</div>
+  <div class="card gold-left">
+    <div class="card-title">Why Travel Content Works</div>
     <p>A regular guy training in a hotel gym in a different city every month, before a full day of trade show meetings, is the most authentic proof of standard that exists. You don't have to explain it. You just show it. People see it and think — if he can hold the standard on the road, I can hold it here.</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Travel Content Formula</div>
+  <div class="card">
+    <div class="card-title">Travel Content Formula</div>
     <div class="row"><span class="rl">Airport</span><span class="rv">Walking shot from behind, gate, wheels on pavement</span></div>
     <div class="row"><span class="rl">Hotel</span><span class="rv">Shoes by the door, coffee close-up, morning routine</span></div>
-    <div class="row"><span class="rl">Hotel gym</span><span class="rv">Tight training clips — same standard, different city</span></div>
+    <div class="row"><span class="rl">Hotel gym</span><span class="rv">Training clips — same standard, different city</span></div>
     <div class="row"><span class="rl">Trade show floor</span><span class="rv">Walking shot from behind, hands, conference energy</span></div>
-    <div class="row"><span class="rl">City</span><span class="rv">Tight shots of the city — streets, buildings, movement</span></div>
+    <div class="row"><span class="rl">City</span><span class="rv">Streets, buildings, movement — tight shots</span></div>
   </div>
-  <div class="note">You never have to say what you do for work. The lifestyle speaks for itself. Someone who travels for business and still trains every day is exactly the Blackline Co. customer.</div>
-
-  <div class="section-title">2026 Travel Schedule</div>
-  <div class="travel-card">
-    <div class="tc-show">Sea Otter Classic</div>
-    <div class="tc-dates">April 16–19 · Week 2 of content</div>
-    <div class="tc-content">First travel content opportunity. Hotel gym clips. Morning routine on the road. Walking the show floor. "The standard travels." — strong content angle this early builds the lifestyle narrative fast.</div>
-  </div>
-  <div class="travel-card">
-    <div class="tc-show">ABC Kids Expo</div>
-    <div class="tc-dates">May 13–15</div>
-    <div class="tc-content">Second travel trip. By now you have 30+ days of content. Training in a hotel gym with the Blackline brand starting to take shape. Good timing for lifestyle consistency content.</div>
-  </div>
-  <div class="travel-card">
-    <div class="tc-show">Sweets & Snacks Expo</div>
-    <div class="tc-dates">May 19–21</div>
-    <div class="tc-content">Back-to-back travel weeks. Content angle: consistency even when the schedule is brutal. "Two cities in two weeks. Standard doesn't move."</div>
-  </div>
-  <div class="travel-card">
-    <div class="tc-show">Fancy Food Show</div>
-    <div class="tc-dates">June 28–30</div>
-    <div class="tc-content">Summer travel. Drop 01 will be live. Wear the product on the road. Hotel gym in the Blackline tee. This is your best product-in-use travel content.</div>
-  </div>
-  <div class="travel-card">
-    <div class="tc-show">Cosmoprof North America</div>
-    <div class="tc-dates">July 13–15</div>
-    <div class="tc-content">Las Vegas. High energy city. Airport content, hotel content, training content. Strong visual backdrop for lifestyle posts.</div>
-  </div>
-  <div class="travel-card">
-    <div class="tc-show">SuperZoo + NACDS + Outdoor Retailer</div>
-    <div class="tc-dates">August 12–21 · Three shows in 10 days</div>
-    <div class="tc-content">Biggest travel stretch of the year. 10 days on the road. This is a major content opportunity — "10 days, 3 cities, standard doesn't move." Build toward Drop 02 with this momentum.</div>
+  <div class="card">
+    <div class="card-title">2026 Travel Schedule</div>
+    <div class="row"><span class="rl">Sea Otter Classic</span><span class="rv">April 16–19 · Monterey, CA ✓ Done</span></div>
+    <div class="row"><span class="rl">ABC Kids Expo</span><span class="rv">May 13–15</span></div>
+    <div class="row"><span class="rl">Sweets & Snacks Expo</span><span class="rv">May 19–21</span></div>
+    <div class="row"><span class="rl">Fancy Food Show</span><span class="rv">June 28–30 · Drop 01 live — wear the product</span></div>
+    <div class="row"><span class="rl">Cosmoprof North America</span><span class="rv">July 13–15 · Las Vegas</span></div>
+    <div class="row"><span class="rl">SuperZoo + NACDS + Outdoor Retailer</span><span class="rv">August 12–21 · Three shows in 10 days</span></div>
   </div>
 </div>
 
 <!-- STORE -->
 <div class="view" id="v-store">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Store & Website</div><div class="sh-sub">Your digital home. Built to convert.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Shopify Setup</div>
+  <div class="card">
+    <div class="card-title">Shopify Setup</div>
     <div class="row"><span class="rl">Plan</span><span class="rv">Basic — $39/month</span></div>
-    <div class="row"><span class="rl">Domain</span><span class="rv">Connect theblacklineco.com</span></div>
-    <div class="row"><span class="rl">Theme (free)</span><span class="rv">Dawn or Sense</span></div>
-    <div class="row"><span class="rl">Theme (paid)</span><span class="rv">Prestige or Impulse — ~$350 one-time</span></div>
-    <div class="row"><span class="rl">Timeline</span><span class="rv">Set up Week 3</span></div>
+    <div class="row"><span class="rl">Domain</span><span class="rv">theblacklineco.com</span></div>
+    <div class="row"><span class="rl">Theme</span><span class="rv">Adelle — $290 — selected and ready</span></div>
+    <div class="row"><span class="rl">Timeline</span><span class="rv">Build once icon logo is approved</span></div>
+    <div class="row"><span class="rl">Why not a freelancer</span><span class="rv">You need to control your own store. Every product change, price update, and new drop handled by you — not someone you have to pay and wait for.</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">Homepage Layout</div>
-    <p><strong>Hero:</strong> Full-width dark image. Bold headline: "Above the Line — or You're Not." CTA: Shop Drop 01.</p>
+  <div class="card">
+    <div class="card-title">Homepage Layout</div>
+    <p><strong>Hero:</strong> Full-width video or dark image. Bold headline: "Above the Line — or You're Not." CTA: Shop Drop 01.</p>
     <p><strong>Brand Statement:</strong> 2–3 sentences. What Blackline Co. is. Short and real.</p>
-    <p><strong>Shop Section:</strong> 3–4 featured products. Dark product photos.</p>
+    <p><strong>Shop Section:</strong> Featured products. Dark product photos.</p>
     <p><strong>Email Capture:</strong> "Join the standard. Early access to every drop."</p>
   </div>
-  <div class="blk">
-    <div class="blk-t">Essential Apps</div>
+  <div class="card">
+    <div class="card-title">Essential Apps</div>
     <div class="row"><span class="rl">Judge.me</span><span class="rv">Free reviews — install before launch</span></div>
     <div class="row"><span class="rl">Klaviyo</span><span class="rv">Email marketing — free to 250 contacts</span></div>
     <div class="row"><span class="rl">Aftership</span><span class="rv">Order tracking — reduces customer service load</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">If You Hire a Developer</div>
-    <p>Budget: $150–300 on Fiverr. Reference brands: Represent, NOBULL, Satisfy Running. Colors: bg #0f0f0f, text #e8e4de, accent #c8a96e. Avoid white backgrounds and generic layouts.</p>
-  </div>
-</div>
-
-<!-- EMAIL -->
-<div class="view" id="v-email">
-  <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Email Marketing</div><div class="sh-sub">Your list is the only audience you actually own.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">Platform — Klaviyo</div>
-    <p>Free up to 250 contacts. Connects directly to Shopify. Build your list from day one via pop-up on the website. Your email list is the only audience that can't be taken away by an algorithm change.</p>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Automated Flows</div>
-    <div class="row"><span class="rl">Welcome Flow</span><span class="rv">3 emails — brand story → pillars → first product</span></div>
-    <div class="row"><span class="rl">Abandoned Cart</span><span class="rv">2 emails — 1hr after + 24hr after</span></div>
-    <div class="row"><span class="rl">Post-Purchase</span><span class="rv">Thank you + review request + next drop tease</span></div>
-  </div>
-  <div class="blk">
-    <div class="blk-t">Monthly Newsletter</div>
-    <p>Send one email per month once you have 50+ subscribers. New drops, behind the scenes, brand updates, travel content. Short, personal, on-brand. Never salesy — always valuable.</p>
   </div>
 </div>
 
 <!-- FINANCIAL PLAN -->
 <div class="view" id="v-financial">
-  <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Financial Plan</div><div class="sh-sub">Honest numbers. Real path to $100K.</div></div>
-
-  <div class="section-title">Startup Budget</div>
-  <table class="fin-table">
-    <thead><tr><th>Item</th><th>Cost</th><th>Notes</th></tr></thead>
-    <tbody>
-      <tr><td>LLC Filing</td><td>$180</td><td>Paid ✓</td></tr>
-      <tr><td>Domain</td><td>$7</td><td>Paid ✓</td></tr>
-      <tr><td>Logo (Fiverr)</td><td>$20–50</td><td>In progress</td></tr>
-      <tr><td>Washington Business License</td><td>$19</td><td>Before Drop 01</td></tr>
-      <tr><td>Trademark Filing</td><td>$250–350</td><td>Month 2</td></tr>
-      <tr><td>Shopify (first month)</td><td>$39</td><td>Week 3</td></tr>
-      <tr><td>Shopify Theme (optional)</td><td>$0–350</td><td>Paid theme optional</td></tr>
-      <tr><td>Klaviyo</td><td>$0</td><td>Free to 250 contacts</td></tr>
-      <tr class="total"><td>Total Setup Cost</td><td>~$600–1,000</td><td></td></tr>
-    </tbody>
-  </table>
-
-  <div class="section-title">Product Development Budget</div>
-  <table class="fin-table">
-    <thead><tr><th>Item</th><th>Cost</th><th>Notes</th></tr></thead>
-    <tbody>
-      <tr><td>Blank samples (2–3 suppliers)</td><td>$100–150</td><td>Test tees + hoodies</td></tr>
+  <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Financial Plan</div><div class="sh-sub">Honest numbers. Real path to $200K personal income.</div></div>
+  <div class="card">
+    <div class="card-title">Startup Budget</div>
+    <table>
+      <tr><th>Item</th><th>Cost</th><th>Status</th></tr>
+      <tr><td>LLC Filing</td><td>$180</td><td><span class="pill pill-green">Paid ✓</span></td></tr>
+      <tr><td>Domain</td><td>$7</td><td><span class="pill pill-green">Paid ✓</span></td></tr>
+      <tr><td>Wave Pro Annual</td><td>$198</td><td><span class="pill pill-green">Paid ✓</span></td></tr>
+      <tr><td>Logo — Wordmark (Fiverr)</td><td>$86</td><td><span class="pill pill-green">Paid ✓</span></td></tr>
+      <tr><td>Logo — Icon (Nadesign5)</td><td>$155</td><td><span class="pill pill-gold">In Progress</span></td></tr>
+      <tr><td>Trademark Filing — Class 25</td><td>$350</td><td><span class="pill pill-green">Filed ✓</span></td></tr>
+      <tr><td>Washington Business License</td><td>$19</td><td><span class="pill pill-gold">Upcoming</span></td></tr>
+      <tr><td>Shopify (first month)</td><td>$39</td><td><span class="pill pill-gold">Upcoming</span></td></tr>
+      <tr><td>Adelle Theme</td><td>$290</td><td><span class="pill pill-gold">Upcoming</span></td></tr>
+      <tr><td><strong>Total Setup Cost</strong></td><td><strong>~$1,324</strong></td><td></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Product Development Budget</div>
+    <table>
+      <tr><th>Item</th><th>Cost</th><th>Notes</th></tr>
+      <tr><td>Blank samples (2–3 suppliers, all products)</td><td>$150–200</td><td>Tees, shorts, sports bras, biker shorts</td></tr>
       <tr><td>Print/decoration samples</td><td>$100–150</td><td>Screen print test runs</td></tr>
       <tr><td>Hang tags + inside labels</td><td>$100–150</td><td>Custom branded</td></tr>
-      <tr><td>First production run</td><td>$2,000–2,500</td><td>50–75 units</td></tr>
+      <tr><td>First production run</td><td>$2,000–2,500</td><td>50–75 units across all 5 products</td></tr>
+      <tr><td>Product photography shoot</td><td>$300–600</td><td>Book Month 2 — before Drop 01</td></tr>
       <tr><td>Buffer</td><td>$300</td><td>Always needed</td></tr>
-      <tr class="total"><td>Total Product Budget</td><td>~$2,600–3,150</td><td></td></tr>
-    </tbody>
-  </table>
-
-  <div class="section-title">Revenue Projections</div>
-  <table class="fin-table">
-    <thead><tr><th>Period</th><th>Revenue</th><th>Notes</th></tr></thead>
-    <tbody>
+      <tr><td><strong>Total Product Budget</strong></td><td><strong>~$2,950–3,900</strong></td><td></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Revenue Projections</div>
+    <table>
+      <tr><th>Period</th><th>Revenue</th><th>Notes</th></tr>
       <tr><td>Months 1–2</td><td>$0</td><td>Building audience, no product yet</td></tr>
       <tr><td>Month 3</td><td>$1,500–2,500</td><td>Drop 01 launch</td></tr>
       <tr><td>Month 4</td><td>$2,500–4,000</td><td>Ads running, momentum building</td></tr>
       <tr><td>Month 5</td><td>$4,000–6,000</td><td>Drop 02, growing audience</td></tr>
-      <tr><td>Month 6</td><td>$8,000–12,000</td><td>Scale ads, ambassador active</td></tr>
+      <tr><td>Month 6</td><td>$8,000–12,000</td><td>Scale ads, female creators active</td></tr>
       <tr><td>Months 7–12</td><td>$70,000–80,000</td><td>Consistent drops, paid ads, scale</td></tr>
-      <tr class="total"><td>Year 1 Total</td><td>~$100,000</td><td>Target</td></tr>
-      <tr class="total"><td>Year 2 Target</td><td>$300,000+</td><td>Projection</td></tr>
-    </tbody>
-  </table>
+      <tr><td><strong>Year 1 Total</strong></td><td><strong>~$100,000</strong></td><td>Target</td></tr>
+      <tr><td><strong>Year 2 Target</strong></td><td><strong>$600,000+</strong></td><td>Path to $200K personal income</td></tr>
+    </table>
+  </div>
+  <div class="card gold-left">
+    <div class="card-title">2-Year Income Path</div>
+    <p>At a 30% profit margin, $667K in revenue = $200K personal income. That's approximately 10,000–12,000 units sold per year at your price points. Aggressive but achievable with consistent drops, female creator activation, paid ads scaling, and your Australian cousin's 100K audience activated at launch.</p>
+    <div class="row"><span class="rl">Year 1 Goal</span><span class="rv">Prove the brand. Hit $100K revenue. Reinvest everything.</span></div>
+    <div class="row"><span class="rl">Year 2 Goal</span><span class="rv">$600K+ revenue. Replace day job income. Full time on Blackline Co.</span></div>
+  </div>
 </div>
 
 <!-- MARGINS -->
 <div class="view" id="v-margins">
   <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Margins & Overhead</div><div class="sh-sub">What it costs, what you make, and what you keep.</div></div>
-
-  <div class="section-title">Per Unit Economics — Core Tee</div>
-  <table class="fin-table">
-    <thead><tr><th>Item</th><th>Cost</th></tr></thead>
-    <tbody>
+  <div class="card">
+    <div class="card-title">Per Unit Economics — Men's Tee</div>
+    <table>
+      <tr><th>Item</th><th>Cost</th></tr>
       <tr><td>Blank (premium tee)</td><td>$8–12</td></tr>
       <tr><td>Screen print (1 color, 1 location)</td><td>$3–5</td></tr>
       <tr><td>Hang tag + inside label</td><td>$0.75–1.50</td></tr>
       <tr><td>Poly bag / packaging</td><td>$0.50–1.00</td></tr>
       <tr><td>Shipping materials</td><td>$1–2</td></tr>
-      <tr class="total"><td>Total Cost Per Unit</td><td>~$13–22</td></tr>
-      <tr><td>Retail Price</td><td>$42–48</td></tr>
-      <tr class="profit"><td>Gross Margin</td><td>~55–68%</td></tr>
-    </tbody>
-  </table>
-
-  <div class="section-title">Per Unit Economics — Hoodie</div>
-  <table class="fin-table">
-    <thead><tr><th>Item</th><th>Cost</th></tr></thead>
-    <tbody>
-      <tr><td>Blank (premium hoodie)</td><td>$18–26</td></tr>
-      <tr><td>Screen print or embroidery</td><td>$5–8</td></tr>
-      <tr><td>Hang tag + inside label</td><td>$0.75–1.50</td></tr>
-      <tr><td>Poly bag / packaging</td><td>$0.75–1.50</td></tr>
-      <tr><td>Shipping materials</td><td>$1.50–2.50</td></tr>
-      <tr class="total"><td>Total Cost Per Unit</td><td>~$26–40</td></tr>
-      <tr><td>Retail Price</td><td>$68–78</td></tr>
-      <tr class="profit"><td>Gross Margin</td><td>~48–62%</td></tr>
-    </tbody>
-  </table>
-
-  <div class="section-title">Monthly Overhead (once live)</div>
-  <table class="fin-table">
-    <thead><tr><th>Expense</th><th>Monthly Cost</th></tr></thead>
-    <tbody>
+      <tr><td><strong>Total Cost Per Unit</strong></td><td><strong>~$13–22</strong></td></tr>
+      <tr><td><strong>Retail Price</strong></td><td><strong>$42–48</strong></td></tr>
+      <tr><td><strong>Gross Margin</strong></td><td><strong>~55–68%</strong></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Per Unit Economics — Men's Shorts (6" inseam)</div>
+    <table>
+      <tr><th>Item</th><th>Cost</th></tr>
+      <tr><td>Blank (training shorts)</td><td>$14–20</td></tr>
+      <tr><td>Screen print or embroidery</td><td>$3–6</td></tr>
+      <tr><td>Hang tag + label</td><td>$0.75–1.50</td></tr>
+      <tr><td>Packaging</td><td>$0.75–1.50</td></tr>
+      <tr><td><strong>Total Cost Per Unit</strong></td><td><strong>~$19–29</strong></td></tr>
+      <tr><td><strong>Retail Price</strong></td><td><strong>$48–58</strong></td></tr>
+      <tr><td><strong>Gross Margin</strong></td><td><strong>~50–60%</strong></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Per Unit Economics — Women's Sports Bra</div>
+    <table>
+      <tr><th>Item</th><th>Cost</th></tr>
+      <tr><td>Blank (sports bra)</td><td>$12–18</td></tr>
+      <tr><td>Screen print or embroidery</td><td>$3–5</td></tr>
+      <tr><td>Hang tag + label</td><td>$0.75–1.50</td></tr>
+      <tr><td>Packaging</td><td>$0.50–1.00</td></tr>
+      <tr><td><strong>Total Cost Per Unit</strong></td><td><strong>~$16–26</strong></td></tr>
+      <tr><td><strong>Retail Price</strong></td><td><strong>$38–45</strong></td></tr>
+      <tr><td><strong>Gross Margin</strong></td><td><strong>~42–58%</strong></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Monthly Overhead (once live)</div>
+    <table>
+      <tr><th>Expense</th><th>Monthly Cost</th></tr>
       <tr><td>Shopify Basic</td><td>$39</td></tr>
       <tr><td>Domain renewal (amortized)</td><td>$1</td></tr>
-      <tr><td>Klaviyo (free until 250 contacts)</td><td>$0–$45</td></tr>
+      <tr><td>Klaviyo (free until 250 contacts)</td><td>$0–45</td></tr>
+      <tr><td>Wave Pro (amortized)</td><td>$17</td></tr>
       <tr><td>Packaging supplies</td><td>$30–60</td></tr>
       <tr><td>Paid ads (Month 3+)</td><td>$150–300</td></tr>
       <tr><td>Content costs (misc)</td><td>$0–50</td></tr>
-      <tr class="total"><td>Total Monthly Overhead</td><td>~$220–495</td></tr>
-    </tbody>
-  </table>
-
-  <div class="section-title">Break-Even Analysis — Drop 01</div>
-  <table class="fin-table">
-    <thead><tr><th>Scenario</th><th>Units Sold</th><th>Revenue</th><th>Est. Profit</th></tr></thead>
-    <tbody>
-      <tr><td>Minimum viable</td><td>30 tees</td><td>~$1,350</td><td>~$600–750</td></tr>
+      <tr><td><strong>Total Monthly Overhead</strong></td><td><strong>~$237–512</strong></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">Break-Even Analysis — Drop 01</div>
+    <table>
+      <tr><th>Scenario</th><th>Units Sold</th><th>Revenue</th><th>Est. Profit</th></tr>
+      <tr><td>Minimum viable</td><td>30 mixed units</td><td>~$1,350</td><td>~$600–750</td></tr>
       <tr><td>Good launch</td><td>50 mixed units</td><td>~$2,500</td><td>~$1,200–1,500</td></tr>
-      <tr class="profit"><td>Strong launch</td><td>75 units</td><td>~$3,750</td><td>~$2,000–2,500</td></tr>
-    </tbody>
-  </table>
-  <div class="note">Break-even on your $3,500 product investment happens at approximately 60–70 mixed units sold. Anything beyond that is profit to reinvest into Drop 02.</div>
+      <tr><td>Strong launch</td><td>75 units</td><td>~$3,750</td><td>~$2,000–2,500</td></tr>
+    </table>
+    <p style="margin-top:12px">Break-even on your ~$3,500 product investment happens at approximately 60–70 mixed units sold. Anything beyond that is profit to reinvest into Drop 02.</p>
+  </div>
 </div>
 
 <!-- GOALS -->
 <div class="view" id="v-goals">
-  <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Goals & Milestones</div><div class="sh-sub">30, 60, 90 days — and beyond.</div></div>
-  <div class="blk acc">
-    <div class="blk-t">30-Day Goals</div>
-    <div class="row"><span class="rl">LLC filed and EIN obtained</span><span class="rv tag tag-green">Done ✓</span></div>
-    <div class="row"><span class="rl">Domain registered</span><span class="rv tag tag-green">Done ✓</span></div>
-    <div class="row"><span class="rl">Instagram + TikTok live</span><span class="rv tag tag-green">Done ✓</span></div>
-    <div class="row"><span class="rl">First videos posted</span><span class="rv tag tag-green">Done ✓</span></div>
-    <div class="row"><span class="rl">30 consecutive days of content</span><span class="rv tag tag-gold">In Progress</span></div>
-    <div class="row"><span class="rl">500+ followers across both platforms</span><span class="rv tag tag-gold">In Progress</span></div>
-    <div class="row"><span class="rl">Logo ordered and approved</span><span class="rv tag tag-gold">In Progress</span></div>
-    <div class="row"><span class="rl">Mercury bank account open</span><span class="rv tag tag-gold">In Review</span></div>
-    <div class="row"><span class="rl">Washington State business license filed</span><span class="rv tag tag-blue">Upcoming</span></div>
+  <div class="sh"><div class="sh-lbl">Blackline Co.</div><div class="sh-title">Goals & Milestones</div><div class="sh-sub">30, 60, 90 days — and the 2-year path to full time.</div></div>
+  <div class="card green-left">
+    <div class="card-title">30-Day Goals — Done ✓</div>
+    <div class="row"><span class="rl">LLC filed and EIN obtained</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">Domain registered</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">Instagram + TikTok live</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">First videos posted</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">Logo approved</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">Mercury bank account open</span><span class="rv green">Done ✓</span></div>
+    <div class="row"><span class="rl">Trademark filed</span><span class="rv green">Done ✓ — Serial #99774755</span></div>
+    <div class="row"><span class="rl">Amex Blue Business applied</span><span class="rv green">Done ✓</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">60-Day Goals</div>
-    <div class="row"><span class="rl">2,000+ followers across platforms</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Shopify store built and ready</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Samples ordered, tested, and approved</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Manufacturer selected for Drop 01</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Female content creators active</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Trademark filed</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Cousin (100K IG) briefed on Drop 01</span><span class="rv"></span></div>
+  <div class="card gold-left">
+    <div class="card-title">60-Day Goals</div>
+    <div class="row"><span class="rl">Female creators active and posting</span><span class="rv">Now — don't wait</span></div>
+    <div class="row"><span class="rl">Icon logo approved</span><span class="rv">This week</span></div>
+    <div class="row"><span class="rl">Shopify store built</span><span class="rv">Once icon logo is done</span></div>
+    <div class="row"><span class="rl">Samples ordered and in hand</span><span class="rv">Month 2</span></div>
+    <div class="row"><span class="rl">1,000+ followers across platforms</span><span class="rv">60-day target</span></div>
+    <div class="row"><span class="rl">Cousin briefed on Drop 01</span><span class="rv">Month 2</span></div>
+    <div class="row"><span class="rl">WA Business License filed</span><span class="rv">Before Drop 01</span></div>
   </div>
-  <div class="blk">
-    <div class="blk-t">90-Day Goals — Drop 01</div>
-    <div class="row"><span class="rl">Drop 01 launched</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">First $1,500+ in revenue</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">5,000+ followers across platforms</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">First paid ads running</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">At least one post with 10K+ views</span><span class="rv"></span></div>
-    <div class="row"><span class="rl">Email list — 100+ subscribers</span><span class="rv"></span></div>
+  <div class="card">
+    <div class="card-title">90-Day Goals — Drop 01</div>
+    <div class="row"><span class="rl">Drop 01 launched</span><span class="rv">Month 3</span></div>
+    <div class="row"><span class="rl">First $1,500+ in revenue</span><span class="rv">Month 3</span></div>
+    <div class="row"><span class="rl">5,000+ followers across platforms</span><span class="rv">Month 3 target</span></div>
+    <div class="row"><span class="rl">First paid ads running</span><span class="rv">Month 3</span></div>
+    <div class="row"><span class="rl">At least one post with 10K+ views</span><span class="rv">Month 3</span></div>
+    <div class="row"><span class="rl">Email list — 100+ subscribers</span><span class="rv">Month 3</span></div>
   </div>
-  <div class="blk acc">
-    <div class="blk-t">Year 1 Targets</div>
+  <div class="card">
+    <div class="card-title">Year 1 Targets</div>
     <div class="row"><span class="rl">Revenue</span><span class="rv gold">$100,000</span></div>
-    <div class="row"><span class="rl">Followers</span><span class="rv gold">50,000+ combined</span></div>
-    <div class="row"><span class="rl">Email List</span><span class="rv gold">2,000+ subscribers</span></div>
-    <div class="row"><span class="rl">Product Drops</span><span class="rv gold">3 drops minimum</span></div>
-    <div class="row"><span class="rl">Product Lines</span><span class="rv gold">Tees, hoodies, hats, tanks — men + women</span></div>
+    <div class="row"><span class="rl">Followers</span><span class="rv">50,000+ combined</span></div>
+    <div class="row"><span class="rl">Email List</span><span class="rv">2,000+ subscribers</span></div>
+    <div class="row"><span class="rl">Product Drops</span><span class="rv">3 drops minimum</span></div>
+    <div class="row"><span class="rl">Product Lines</span><span class="rv">Tees, shorts, sports bras, biker shorts, hoodies, hats</span></div>
+  </div>
+  <div class="card gold-left">
+    <div class="card-title">Year 2 — The Goal</div>
+    <div class="row"><span class="rl">Revenue Target</span><span class="rv gold">$600,000+</span></div>
+    <div class="row"><span class="rl">Personal Income</span><span class="rv gold">$200,000+</span></div>
+    <div class="row"><span class="rl">Followers</span><span class="rv">200,000+ combined</span></div>
+    <div class="row"><span class="rl">Employment Status</span><span class="rv gold">Full time on Blackline Co.</span></div>
+    <div class="row"><span class="rl">Product</span><span class="rv">First custom manufactured pieces launching</span></div>
+    <div class="row"><span class="rl">What makes it happen</span><span class="rv">Post every day. Launch great product. Serve the customer. Don't stop.</span></div>
   </div>
 </div>
 
 </div>
 
 <script>
-function showView(id,btn){
+function show(id, btn){
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   document.querySelectorAll('.sb-btn').forEach(b=>b.classList.remove('active'));
   document.getElementById('v-'+id).classList.add('active');
